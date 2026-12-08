@@ -1,0 +1,20 @@
+{
+  "name": "notion_bulk_export",
+  "package": "notion-bulk-export",
+  "version": "1.0.0",
+  "title": "مكتبة notion_bulk_export للغة APL",
+  "description": "مكتبة notion_bulk_export للغة APL. كلمات عربية للغة APL تلف حزمة notion_bulk_export.",
+  "entry": "notion_bulk_export_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "notion-bulk-export"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "notion_bulk_export"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-notion_bulk_export"
+}

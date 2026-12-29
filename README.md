@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة notion_bulk_export للغة APL
 
 مكتبة notion_bulk_export للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `notion_bulk_export`.
